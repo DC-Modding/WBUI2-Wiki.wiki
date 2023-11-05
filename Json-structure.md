@@ -113,3 +113,7 @@
         }
       }
 ```
+- layout: 1/2/3/4
+  - Set one of the four different layouts.  
+![Layout 1](https://imgur.com/YZd8Nfj) 
+  - You can upload a custom image for example at [**imgur**](http://imgur.com "imgur").
