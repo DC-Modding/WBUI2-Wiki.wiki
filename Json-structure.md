@@ -49,7 +49,7 @@
 
 - The minimal structure is as follows:
 ```
-"tabs": [
+    "tabs": [
       {
         "tab1": {
           "layout": 1,
@@ -63,7 +63,7 @@
 ```
 - For every additional object just count up on the object naming. e.g.:
 ```
-"tabs": [
+    "tabs": [
       {
         "tab1": {
           "layout": 1,
@@ -84,13 +84,12 @@
       }
     ],
 ```
-- There is no theoretical limit on how many tabs object you could add. You'll hit the end of the UI at some point tho.
+- There is no theoretical limit on how many tabs*n* objects you could add. You'll hit the end of the UI at some point tho.
 
 ## tab*n* object
 
 - The minimal structure is as follows:
 ```
-      {
         "tab1": {
           "layout": 1,
           "buttontext": "1 Box layout",
@@ -98,7 +97,6 @@
           "text1": "This text goes into the box",
           "imageurl": "https://i.imgur.com/mGt3cAF.png"
         }
-      }
 ```
 - The maximum structure is as follows:
 ```
@@ -106,16 +104,15 @@
           "layout": 4,
           "buttontext": "4 Box layout",
           "title1": "Top left title",
-          "title2": "<TextStyle.Green>Top right title</>",
-          "title3": "<TextStyle.Blue>bottom left title</>",
-          "title4": "<TextStyle.Yellow>bottom right title</>",
-          "text1": "<TextStyle.Orange>This text goes into the top left box</>",
-          "text2": "<TextStyle.Violet>This text goes into the top right box</>",
-          "text3": "<TextStyle.Red>This text goes into the bottom left box</>",
-          "text4": "<TextStyle.White>This text goes into the bottom right box</>",
+          "title2": "Top right title",
+          "title3": "bottom left title",
+          "title4": "bottom right title",
+          "text1": "This text goes into the top left box",
+          "text2": "This text goes into the top right box",
+          "text3": "This text goes into the bottom left box",
+          "text4": "This text goes into the bottom right box",
           "imageurl": "https://i.imgur.com/mGt3cAF.png"
         }
-      }
 ```
 - layout: 1/2/3/4
   - Set one of the four different layouts.  
@@ -134,3 +131,43 @@
     - Upload your image
     - Rightclick on the image and select "copy image address"
     - Paste this adress as the imageurl
+- text*n*
+  - To pass the JSON validation, use "\n" to generate newlines.
+  - Special characters like `"` have to be escaped with a `\`.
+### buttontext / title*n* / text*n* coloring
+  - The font color of these keys/values can be changed with a special syntax:
+    - This would be <TextStyle.Red>Red text</>
+    - This would be <TextStyle.Green>Green text</>
+    - This would be <TextStyle.Blue>Blue text</>
+    - This would be <TextStyle.Yellow>Yellow text</>
+    - This would be <TextStyle.Orange>Orange text</>
+    - This would be <TextStyle.Violet>Violet text</>
+    - This would be <TextStyle.White>White text</>
+    - This would be <TextStyle.Black>Black text</>
+  - Only the text between `<TextStyle.Red></>` will be colored. The rest will be the default light blue.
+
+## links array
+
+- The minimal structure is as follows:
+```
+    "links": [
+      {
+        "link1": {
+          "text": "Link to Wiki",
+          "url": "https://github.com/DC-Modding/WBUI2-Wiki/wiki"
+        }
+      }
+    ]
+```
+- There is no theoretical limit on how many link*n* objects you could add. You'll hit the end of the UI at some point tho.
+
+## link*n* object
+
+- The strucutre is as follows:
+```
+        "link1": {
+          "text": "Link to Wiki",
+          "url": "https://github.com/DC-Modding/WBUI2-Wiki/wiki"
+        }
+```
+- Text can be colored just like [the other](https://github.com/DC-Modding/WBUI2-Wiki/wiki/Json-structure/_edit#buttontext--titlen--textn-coloring)
