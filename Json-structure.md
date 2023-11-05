@@ -1,5 +1,21 @@
 ## settings object
 
+- The structure is as follows:
+``` 
+{
+    "settings": {
+        "OpenButton": 0,
+        "HideIcon": false,
+        "HideIconAfter": 60,
+        "IconURL": "https://i.imgur.com/OZ6xOjY.png",
+        "DisableIconText": false,
+        "IconPosition": 0,
+        "IconTextColor": 0,
+        "OpenOnStart": true,
+        "OpenOnStartOnlyNewPlayers": true,
+        "UpdateInterval": 12
+      },
+```
 - OpenButton: 0/1/2/3/4/5/6 (Default: 0) 
   - Determines the button the player needs to press to open the UI. 
   - 0=F1, 1=F2, 2=F3, 3=F4, 4=F5, 5=Delete, 6=Home
@@ -27,4 +43,73 @@
 
 ## tabs array
 
+- The minimal structure is as follows:
+```
+"tabs": [
+      {
+        "tab1": {
+          "layout": 1,
+          "buttontext": "1 Box layout",
+          "title1": "title",
+          "text1": "This text goes into the box",
+          "imageurl": "https://i.imgur.com/mGt3cAF.png"
+        }
+      }
+    ],
+```
+- For every additional object just count up on the object naming. e.g.:
+```
+"tabs": [
+      {
+        "tab1": {
+          "layout": 1,
+          "buttontext": "1 Box layout",
+          "title1": "title",
+          "text1": "This text goes into the box",
+          "imageurl": "https://i.imgur.com/mGt3cAF.png"
+        }
+      },
+      {
+        "tab2": {
+          "layout": 1,
+          "buttontext": "1 Box layout",
+          "title1": "title",
+          "text1": "This text goes into the box",
+          "imageurl": "https://i.imgur.com/mGt3cAF.png"
+        }
+      }
+    ],
+```
+- There is no theoretical limit on how many tabs object you could add. You'll hit the end of the UI at some point tho.
 
+## tab*n* object
+
+- The minimal structure is as follows:
+```
+      {
+        "tab1": {
+          "layout": 1,
+          "buttontext": "1 Box layout",
+          "title1": "title",
+          "text1": "This text goes into the box",
+          "imageurl": "https://i.imgur.com/mGt3cAF.png"
+        }
+      }
+```
+- The maximum structure is as follows:
+```
+        "tab4": {
+          "layout": 4,
+          "buttontext": "4 Box layout",
+          "title1": "Top left title",
+          "title2": "<TextStyle.Green>Top right title</>",
+          "title3": "<TextStyle.Blue>bottom left title</>",
+          "title4": "<TextStyle.Yellow>bottom right title</>",
+          "text1": "<TextStyle.Orange>This text goes into the top left box</>",
+          "text2": "<TextStyle.Violet>This text goes into the top right box</>",
+          "text3": "<TextStyle.Red>This text goes into the bottom left box</>",
+          "text4": "<TextStyle.White>This text goes into the bottom right box</>",
+          "imageurl": "https://i.imgur.com/mGt3cAF.png"
+        }
+      }
+```
