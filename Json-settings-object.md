@@ -24,3 +24,5 @@
   - If true the UI only opens automatically the first time the player spawns on the server.
 - UpdateInterval: Integer (Default: 12) 
   - This value determines the time in hours the mod automatically pulls the JSON from the URL to update settings.
+
+## Tabs
