@@ -2,3 +2,16 @@ Welcome to the WBUI2-Wiki!
 
 # General Information
 
+- To pass the JSON validation, use "\n" to generate newlines.
+- Special characters like double quotes have to be escaped with a "\".
+- Be careful with the file size of the images. The user have to download the images.
+- You can trigger an update of the JSON via console command: `cheat scriptcommand WBUI2 update`
+- Join my [Discord](https://discord.com/invite/K7NyrTV "discord") if you need further help
+
+# Table of Content
+
+### [1. GameUserSettings.ini](https://github.com/DC-Modding/WBUI2-Wiki/wiki/1.-GameUserSettings.ini)
+
+### [2. Json structure](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure)
+
+### [3. Hosting the Json](https://github.com/DC-Modding/WBUI2-Wiki/wiki/3.-Hosting-the-Json)
