@@ -1,4 +1,4 @@
-## Json settings object
+## settings object
 
 - OpenButton: 0/1/2/3/4/5/6 (Default: 0) 
   - Determines the button the player needs to press to open the UI. 
@@ -25,4 +25,6 @@
 - UpdateInterval: Integer (Default: 12) 
   - This value determines the time in hours the mod automatically pulls the JSON from the URL to update settings.
 
-## Tabs
+## tabs array
+
+
