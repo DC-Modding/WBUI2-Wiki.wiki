@@ -16,6 +16,14 @@ Welcome to the WBUI2-Wiki!
 
 ### [1. GameUserSettings.ini](https://github.com/DC-Modding/WBUI2-Wiki/wiki/1.-GameUserSettings.ini)
 
+- [1.1 INI Header](https://github.com/DC-Modding/WBUI2-Wiki/wiki/1.-GameUserSettings.ini#ini-header)
+- [1.2 INI Option](https://github.com/DC-Modding/WBUI2-Wiki/wiki/1.-GameUserSettings.ini#ini-option)
+
 ### [2. Json structure](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure)
+
+- [2.1 settings object](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure#settings-object)
+- [2.2 tabs array](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure#tabs-array)
+- [2.3 tab*n* object](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure#tabn-object)
+  - [2.3.1 buttontext / titlen / textn coloring](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure#buttontext--titlen--textn-coloring)
 
 ### [3. Hosting the Json](https://github.com/DC-Modding/WBUI2-Wiki/wiki/3.-Hosting-the-Json)
