@@ -6,8 +6,12 @@ Welcome to the WBUI2-Wiki!
 - Special characters like double quotes have to be escaped with a "\".
 - Be careful with the file size of the images. The user have to download the images.
 - You can trigger an update of the JSON via console command: `cheat scriptcommand WBUI2 update`
-- Join my [Discord](https://discord.com/invite/K7NyrTV "discord") if you need further help
-
+- Join my [Discord](https://discord.com/invite/K7NyrTV "discord") if you need further help  
+  
+- Default JSON https://raw.githubusercontent.com/DC-Modding/WBUI2-Wiki/main/default.json
+- Example JSON https://raw.githubusercontent.com/DC-Modding/WBUI2-Wiki/main/example.json
+  
+  
 # Table of Content
 
 ### [1. GameUserSettings.ini](https://github.com/DC-Modding/WBUI2-Wiki/wiki/1.-GameUserSettings.ini)
