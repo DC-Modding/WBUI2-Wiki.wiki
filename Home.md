@@ -33,6 +33,7 @@ Welcome to the WBUI2-Wiki!
 - [2.2 tabs array](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure#tabs-array)
 - [2.3 tab*n* object](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure#tabn-object)
   - [2.3.1 buttontext / titlen / textn coloring](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure#buttontext--titlen--textn-coloring)
+  - [2.3.2 textn coloring (bigger font size)](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure#232-textn-coloring-bigger-font-size)
 - [2.4 links array](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure#24-links-array)
 - [2.5 linkn object](https://github.com/DC-Modding/WBUI2-Wiki/wiki/2.-Json-structure#25-linkn-object)
 
