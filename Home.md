@@ -47,3 +47,9 @@ Welcome to the WBUI2-Wiki!
 - [3.2 Github](https://github.com/DC-Modding/WBUI2-Wiki/wiki/3.-Hosting-the-Json#32-github)
   - [3.2.1 Editing the file](https://github.com/DC-Modding/WBUI2-Wiki/wiki/3.-Hosting-the-Json#321-editing-the-file)
 - [3.3 Additional info](https://github.com/DC-Modding/WBUI2-Wiki/wiki/3.-Hosting-the-Json#33-additional-info)
+
+***
+
+### [4. Hosting the images](https://github.com/DC-Modding/WBUI2-Wiki/wiki/4.-Hosting-the-images)
+
+- [4.1 Imgur.com](https://github.com/DC-Modding/WBUI2-Wiki/wiki/4.-Hosting-the-images#41-imgurcom)
