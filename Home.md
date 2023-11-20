@@ -2,11 +2,11 @@ Welcome to the WBUI2-Wiki!
 
 # General Information
 
-- To pass the JSON validation, use "\n" to generate newlines.
-- Use [Jsonlint](https://jsonlint.com) to validate your json.  
-- Special characters like double quotes have to be escaped with a `\`.
-- Be careful with the file size of the images. The user have to download the images.
-- You can trigger an update of the JSON via console command: `cheat scriptcommand WBUI2 update`.  
+- To pass the JSON validation, use "\n" to generate newlines
+- Use [Jsonlint](https://jsonlint.com) to validate your json
+- Special characters like double quotes have to be escaped with a `\`
+- Be careful with the file size of the images. The user have to download the images
+- You can trigger an update of the JSON via console command: `cheat scriptcommand WBUI2 update`  
 - UI can now be opened via radial menue
   - This is only enabled if you're playing on a console or you play actively with a gamepad
 - There is an Admin menue to set the `JsonURL` and enable `Debug-Mode`
@@ -14,6 +14,7 @@ Welcome to the WBUI2-Wiki!
     - You might need to have the "Admin-icon" enabled
   - The URL in the Admin menue overrides the URL in the INI
   - If you want to go back to the URL set in INI, click in the textbox of the Admin menue, delete everything in it and save
+  - There is an `Update` button which behaves like `cheat scriptcommand WBUI2 update`
   
 #### Join my [Discord](https://discord.com/invite/K7NyrTV "discord") if you need further help.  
 
